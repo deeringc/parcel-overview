@@ -62,7 +62,7 @@ class ParcelDigest:
 
 
 async def main() -> None:
-    await workflows.run_worker([ParcelDigest, run_parcel_digest])
+    await workflows.run_worker([ParcelDigest])
 
 
 if __name__ == "__main__":
